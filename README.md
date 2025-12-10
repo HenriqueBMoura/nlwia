@@ -43,7 +43,7 @@ Perfect for quickly understanding the content of short videos without having to 
 
 Before running this project, make sure you have installed:
 
-- [Node.js](https://nodejs.org/) (version 14 or higher)
+- [Node.js](https://nodejs.org/) (version 18 or higher recommended)
 - npm or yarn package manager
 
 ## 🚀 Getting Started
